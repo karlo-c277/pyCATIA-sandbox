@@ -50,7 +50,7 @@ Into the folder `C:\Users\pyCatia sandbox` add:
 
 - `startup.py` - runs, opens or creates the Part document, calls `model.py`, saves the document
 - `model.py` - contains the `modelTheModel()` function where the model geometry is defined
-- `python_launch.bat` (or `.cmd`) - batch file that activates `env` and runs `startup.py`
+- `python_launch.bat` - batch file that activates `env` and runs `startup.py`
 
 ### 6. Contents of `python_launch.bat`
 
