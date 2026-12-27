@@ -1,4 +1,4 @@
-def modelTheModel():
+def modelTheModel(part, partName):
     xy_plane = part.origin_elements.plane_xy
     geo_set = part.hybrid_bodies.add()
     geo_set.name = 'GeoSet_1'
