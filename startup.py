@@ -44,7 +44,7 @@ part = part_document.part
 part.part_number = partName
 
 file_path = os.path.join(folder, f"{partName}.CATPart")
-modelTheModel()
+modelTheModel(part, partName)
 
 if isOpen:
     part_document.save()
